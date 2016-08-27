@@ -1,0 +1,6 @@
+[Process Small Files on Hadoop Using CombineFileInputFormat (1)](
+http://www.idryman.org/blog/2013/09/22/process-small-files-on-hadoop-using-combinefileinputformat-1/)
+
+[StackOverflow](
+http://stackoverflow.com/questions/14270317/implementation-for-combinefileinputformat-hadoop-0-20-205/14284330#14284330)
+
