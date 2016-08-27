@@ -5,3 +5,4 @@ http://www.idryman.org/blog/2013/09/22/process-small-files-on-hadoop-using-combi
 >. [StackOverflow](
 http://stackoverflow.com/questions/14270317/implementation-for-combinefileinputformat-hadoop-0-20-205/14284330#14284330)
 
+>. [CombineFileInputFormat - Mapreduce code to handle many small files](http://hadoopsupport.blogspot.com/2015/02/combinefileinputformat-mapreduce-code.html)
