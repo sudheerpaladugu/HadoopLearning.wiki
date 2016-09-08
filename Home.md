@@ -7,6 +7,6 @@ http://stackoverflow.com/questions/14270317/implementation-for-combinefileinputf
 
 >. [CombineFileInputFormat - Mapreduce code to handle many small files](http://hadoopsupport.blogspot.com/2015/02/combinefileinputformat-mapreduce-code.html)
 
->. [Custome Wriables Example](http://hadooptutorial.info/creating-custom-hadoop-writable-data-type/)
- [StackOverflow](http://stackoverflow.com/questions/15810550/output-a-list-from-a-hadoop-map-reduce-job-using-custom-writable)
+>. [Custome Wriables Example](http://hadooptutorial.info/creating-custom-hadoop-writable-data-type/) | 
+ [StackOverflow](http://stackoverflow.com/questions/15810550/output-a-list-from-a-hadoop-map-reduce-job-using-custom-writable) | 
 [StackOverflow](http://stackoverflow.com/questions/34679187/hadoop-mapreduce-custom-writable-static-context)
