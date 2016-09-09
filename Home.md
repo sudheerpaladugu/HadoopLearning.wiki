@@ -10,3 +10,5 @@ http://stackoverflow.com/questions/14270317/implementation-for-combinefileinputf
 >. [Custome Writables Example](http://hadooptutorial.info/creating-custom-hadoop-writable-data-type/) | 
  [StackOverflow](http://stackoverflow.com/questions/15810550/output-a-list-from-a-hadoop-map-reduce-job-using-custom-writable) | 
 [StackOverflow](http://stackoverflow.com/questions/34679187/hadoop-mapreduce-custom-writable-static-context)
+
+>. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
