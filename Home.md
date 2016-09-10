@@ -1,14 +1,39 @@
+
 ###Sample code for CombineFileInputFormat -
 >. [Process Small Files on Hadoop Using CombineFileInputFormat (1)](
 http://www.idryman.org/blog/2013/09/22/process-small-files-on-hadoop-using-combinefileinputformat-1/)
 
 >. [StackOverflow](
-http://stackoverflow.com/questions/14270317/implementation-for-combinefileinputformat-hadoop-0-20-205/14284330#14284330)
+http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputformat-hadoop-0-20-205/14284330#14284330)
 
 >. [CombineFileInputFormat - Mapreduce code to handle many small files](http://hadoopsupport.blogspot.com/2015/02/combinefileinputformat-mapreduce-code.html)
 
->. [Custome Writables Example](http://hadooptutorial.info/creating-custom-hadoop-writable-data-type/) | 
+>. [Custome Writables Example](http://ha dooptutorial.info/creating-custom-hadoop-writable-data-type/) | 
  [StackOverflow](http://stackoverflow.com/questions/15810550/output-a-list-from-a-hadoop-map-reduce-job-using-custom-writable) | 
 [StackOverflow](http://stackoverflow.com/questions/34679187/hadoop-mapreduce-custom-writable-static-context)
 
 >. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
+
+
+
+
+-------------------------------------------------------------------------------------------------------------------------
+###Import OVF file to Oracle Virtual Machine - 
+
+[To recover below error in windows 10]
+1. [to go to Windows 10 BIOS] (http://www.asus.com/NZ/support/FAQ/1013015)
+2. [Enable 'Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
+
+[8:20:27 PM] Chakri Maganti: VD: error VERR_VD_VMDK_INVALID_HEADER
+[8:23:39 PM] Chakri Maganti: Could not open the medium storage unit 'C:\BigData\Cloudera_Hadoop_VM_Files\cloudera-quickstart-vm-5.5.0-0-virtualbox-disk1.vmdk'.
+VMDK: descriptor does not start as expected in 'C:\BigData\Cloudera_Hadoop_VM_Files\cloudera-quickstart-vm-5.5.0-0-virtualbox-disk1.vmdk' (VERR_VD_VMDK_INVALID_HEADER).
+VD: error VERR_VD_VMDK_INVALID_HEADER opening image file 'C:\BigData\Cloudera_Hadoop_VM_Files\cloudera-quickstart-vm-5.5.0-0-virtualbox-disk1.vmdk' (VERR_VD_VMDK_INVALID_HEADER).
+
+
+Result Code: 
+VBOX_E_FILE_ERROR (0x80BB0004)
+Component: 
+ApplianceWrap
+Interface: 
+IAppliance {8398f026-4add-4474-5bc3-2f9f2140b23e}
+
