@@ -18,6 +18,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 ###Virtual Box and Cloudera Quickstart VM Installation Tutorial
 >. [Virtual Box and Cloudera Quickstart VM Installation Tutorial](https://www.youtube.com/watch?v=BeCtjd86YXo)  
+>. [How to install Cloudera QuickStart VM on VMware](https://www.youtube.com/watch?v=oNQ8f2My5Hs) 
 
 
 -------------------------------------
