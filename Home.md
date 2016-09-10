@@ -20,8 +20,8 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 -------------------------------------------------------------------------------------------------------------------------
 ###Import OVF file to Oracle Virtual Machine - 
 
-[To recover below error in windows 10]
-1. [to go to Windows 10 BIOS] (http://www.asus.com/NZ/support/FAQ/1013015)
+[To recover below error in windows 10] 
+1. [to go to Windows 10 BIOS] (http://www.asus.com/NZ/support/FAQ/1013015) 
 2. [Enable 'Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
 
 [8:20:27 PM] Chakri Maganti: VD: error VERR_VD_VMDK_INVALID_HEADER
