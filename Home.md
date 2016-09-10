@@ -17,12 +17,24 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 
 
--------------------------------------------------------------------------------------------------------------------------
+-------------------------------------
 ###Import OVF file to Oracle Virtual Machine - 
 
 [To recover below error in windows 10] 
-1. [to go to Windows 10 BIOS] (http://www.asus.com/NZ/support/FAQ/1013015) 
-2. [Enable 'Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
+>. 1. [Go to Windows 10 BIOS]
+To access your BIOS on a Windows 10 PC, you must follow these steps.
+Navigate to settings. ...
+Select Update & security.
+Select Recovery from the left menu.
+Click Restart Now under Advanced startup. ...
+Click Troubleshoot.
+Click Advanced options.
+Select UEFI Firmware Settings.
+Click Restart.
+
+>. OR  (http://www.asus.com/NZ/support/FAQ/1013015) 
+
+>. 2.  [Enable 'Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
 
 [8:20:27 PM] Chakri Maganti: VD: error VERR_VD_VMDK_INVALID_HEADER
 [8:23:39 PM] Chakri Maganti: Could not open the medium storage unit 'C:\BigData\Cloudera_Hadoop_VM_Files\cloudera-quickstart-vm-5.5.0-0-virtualbox-disk1.vmdk'.
