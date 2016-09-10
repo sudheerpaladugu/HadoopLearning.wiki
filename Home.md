@@ -21,7 +21,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 ###Import OVF file to Oracle Virtual Machine - 
 
 [To recover below error in windows 10] 
->. 1. [Go to Windows 10 BIOS] 
+>. 1. [Go to Windows 10 BIOS] (http://www.laptopmag.com/articles/access-bios-windows-10)
 
 >. To access your BIOS on a Windows 10 PC, you must follow these steps.
  
