@@ -16,7 +16,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 
 ###Youtube Tutorial
->. [Hadoop Map Reduce Programming 101 - 02 Setup Hadoop Cloudera Quick Start VM](Hadoop Map Reduce Programming 101 - 02 Setup Hadoop Cloudera Quick Start VM)
+>. [Hadoop Map Reduce Programming 101 - 02 Setup Hadoop Cloudera Quick Start VM](https://www.youtube.com/watch?v=p7uCyFfWL-c)
 
 __________________________________________________________________________________________________________________________
 ###Virtual Box and Cloudera Quickstart VM Installation Tutorial
