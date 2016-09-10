@@ -22,15 +22,15 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 [To recover below error in windows 10] 
 >. 1. [Go to Windows 10 BIOS]
-To access your BIOS on a Windows 10 PC, you must follow these steps.
-Navigate to settings. ...
-Select Update & security.
-Select Recovery from the left menu.
-Click Restart Now under Advanced startup. ...
-Click Troubleshoot.
-Click Advanced options.
-Select UEFI Firmware Settings.
-Click Restart.
+> To access your BIOS on a Windows 10 PC, you must follow these steps.
+> Navigate to settings. ...
+> Select Update & security.
+> Select Recovery from the left menu.
+> Click Restart Now under Advanced startup. ...
+> Click Troubleshoot.
+> Click Advanced options.
+> Select UEFI Firmware Settings.
+> Click Restart.
 
 >. OR  (http://www.asus.com/NZ/support/FAQ/1013015) 
 
