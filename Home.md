@@ -16,6 +16,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 
 ###Youtube Tutorial
+>. [IT Versity for MS Students] (https://www.youtube.com/c/itversityin)
 >. [Hadoop Map Reduce Programming 101 - 02 Setup Hadoop Cloudera Quick Start VM](https://www.youtube.com/watch?v=p7uCyFfWL-c)
 
 __________________________________________________________________________________________________________________________
