@@ -43,7 +43,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 >. OR  (http://www.asus.com/NZ/support/FAQ/1013015) 
 
->. 2.  [Enable 'Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
+>. 2.  [Enable Virtualization Technology] (https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/)
 
 [8:20:27 PM] Chakri Maganti: VD: error VERR_VD_VMDK_INVALID_HEADER
 [8:23:39 PM] Chakri Maganti: Could not open the medium storage unit 'C:\BigData\Cloudera_Hadoop_VM_Files\cloudera-quickstart-vm-5.5.0-0-virtualbox-disk1.vmdk'.
