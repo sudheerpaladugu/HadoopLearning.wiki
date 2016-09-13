@@ -9,6 +9,8 @@
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
+>. [Enabling you for cloud and big data](http://blog.enablecloud.com/2014/05/writing-custom-hadoop-writable-and.html?m=1)
+
 >. [Process Small Files on Hadoop Using CombineFileInputFormat (1)](
 http://www.idryman.org/blog/2013/09/22/process-small-files-on-hadoop-using-combinefileinputformat-1/)
 
