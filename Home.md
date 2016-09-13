@@ -5,7 +5,7 @@
 
 > SysOut/SysErr log location - /var/log/hadoop-yarn/apps/cloudera/logs/<application_id>
 
-> [WordCount PDF](https://web.stanford.edu/class/cs246/homeworks/tutorial.pdf)
+> [WordCount Example PDF](https://web.stanford.edu/class/cs246/homeworks/tutorial.pdf)
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
