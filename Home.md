@@ -1,8 +1,9 @@
 ###Cloudera Docs
->. [Hadoop Default Ports Quick Reference](http://blog.cloudera.com/blog/2009/08/hadoop-default-ports-quick-reference/)
+> [Hadoop Default Ports Quick Reference](http://blog.cloudera.com/blog/2009/08/hadoop-default-ports-quick-reference/)
 
->.[Ports Used by Components of CDH 5](https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_ports_cdh5.html)
+> [Ports Used by Components of CDH 5](https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_ports_cdh5.html)
 
+> SysOut/SysErr log location - /var/log/hadoop-yarn/apps/cloudera/logs/application_1471148780976_0001
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
