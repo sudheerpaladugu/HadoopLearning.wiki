@@ -8,6 +8,8 @@
 > [WordCount Example PDF](https://web.stanford.edu/class/cs246/homeworks/tutorial.pdf)
 
 > [Hadoop Online Tutorial](http://hadooptutorial.info/introduction-to-hadoop-streaming/)
+
+> [org.apache.hadoop.mapreduce.lib.partition.TotalOrderPartitioner](http://www.programcreek.com/java-api-examples/index.php?api=org.apache.hadoop.mapred.SequenceFileOutputFormat)
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
