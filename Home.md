@@ -9,8 +9,8 @@
 
 > [Hadoop Online Tutorial](http://hadooptutorial.info/introduction-to-hadoop-streaming/)
 
-> [TotalOrderPartitioner](http://blog.ditullio.fr/2016/01/04/hadoop-basics-total-order-sorting-mapreduce/) [StackOverflow](http://stackoverflow.com/questions/25051671/totalorderpartitioner-ignores-partition-file-location)
-[StackOverflow](http://stackoverflow.com/questions/23685734/totalorderpartitioner-in-mapreduce-example)
+> [TotalOrderPartitioner](http://blog.ditullio.fr/2016/01/04/hadoop-basics-total-order-sorting-mapreduce/) | [StackOverflow](http://stackoverflow.com/questions/25051671/totalorderpartitioner-ignores-partition-file-location)
+ | [StackOverflow](http://stackoverflow.com/questions/23685734/totalorderpartitioner-in-mapreduce-example)
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
