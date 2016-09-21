@@ -88,11 +88,18 @@ IAppliance {8398f026-4add-4474-5bc3-2f9f2140b23e}
 ---------------------------------------------------------------------------------------------------------
 Share Windows folder with Oracle Virtual box - Linux box
 >1 -Create a folder Windows - WIN_Cloudera
+
 >. Select this folder in Oracle Virtual Box - Settings - Shared Folder 
+
 >. Choose Auto Mount and Permanent
 
 >2-Login to Linux
+
 >.mkdir /home/cloudera/WIN_Cloudera
+
 >.chmod 777 WIN_Cloudera
-sudo mount -t vboxsf WIN_Cloudera /home/cloudera/WIN_Cloudera
+
+>. Mount WIN_Cloudera with Windows folder
+
+>. sudo mount -t vboxsf WIN_Cloudera /home/cloudera/WIN_Cloudera
 
