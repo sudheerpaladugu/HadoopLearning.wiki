@@ -11,6 +11,10 @@
 
 > [TotalOrderPartitioner](http://blog.ditullio.fr/2016/01/04/hadoop-basics-total-order-sorting-mapreduce/) | [StackOverflow](http://stackoverflow.com/questions/25051671/totalorderpartitioner-ignores-partition-file-location)
  | [StackOverflow](http://stackoverflow.com/questions/23685734/totalorderpartitioner-in-mapreduce-example)
+
+> [Secondary Sort Ex - 1](http://www.javamakeuse.com/2016/04/secondary-sort-example-in-hadoop-mapreduce.html)
+
+> [Secondary Sort Ex - 2](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/ch01.html)
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
