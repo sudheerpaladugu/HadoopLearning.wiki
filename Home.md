@@ -1,4 +1,8 @@
 ###Cloudera Docs
+>. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
+
+>a. [Data Algorithms](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/) | [html](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/toc01.html) 
+
 > [Hadoop Default Ports Quick Reference](http://blog.cloudera.com/blog/2009/08/hadoop-default-ports-quick-reference/)
 
 > [Ports Used by Components of CDH 5](https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_ports_cdh5.html)
@@ -33,8 +37,6 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 >. [Custome Writables Example](http://hadooptutorial.info/creating-custom-hadoop-writable-data-type/) | 
  [StackOverflow](http://stackoverflow.com/questions/15810550/output-a-list-from-a-hadoop-map-reduce-job-using-custom-writable) | 
 [StackOverflow](http://stackoverflow.com/questions/34679187/hadoop-mapreduce-custom-writable-static-context)
-
->. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
 
 
 ###Youtube Tutorial
