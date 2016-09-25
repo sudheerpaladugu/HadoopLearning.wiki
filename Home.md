@@ -1,7 +1,7 @@
 ###Cloudera Docs
 >. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
 
->a. [Data Algorithms](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/) | [html](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/toc01.html) 
+>. [Data Algorithms](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/) | [html](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/toc01.html) 
 
 > [Hadoop Default Ports Quick Reference](http://blog.cloudera.com/blog/2009/08/hadoop-default-ports-quick-reference/)
 
