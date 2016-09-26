@@ -1,4 +1,6 @@
 ###Cloudera Docs
+>. [Cloudera Qickstart](https://www.cloudera.com/documentation/enterprise/5-5-x/topics/quickstart.html)
+
 >. [Hadoop PDF](https://www.iteblog.com/downloads/OReilly.Hadoop.The.Definitive.Guide.4th.Edition.2015.3.pdf)
 
 >. [Data Algorithms](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/) | [html](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/toc01.html) 
