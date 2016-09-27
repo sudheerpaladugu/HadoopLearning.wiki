@@ -23,7 +23,10 @@
 > [Secondary Sort Ex - 2](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/ch01.html)
 
 >. [Good Example for Mean, Max Count etc...](http://www.slideshare.net/andreaiacono/mapreduce-34478449)
+
+> [MAPREDUCE PATTERNS, ALGORITHMS, AND USE CASES](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/)
 _______________________________________________________________________________________________________________
+
 
 ###Sample code for CombineFileInputFormat -
 >. [Enabling you for cloud and big data](http://blog.enablecloud.com/2014/05/writing-custom-hadoop-writable-and.html?m=1)
