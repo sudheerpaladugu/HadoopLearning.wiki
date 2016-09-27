@@ -21,6 +21,8 @@
 > [Secondary Sort Ex - 1](http://www.javamakeuse.com/2016/04/secondary-sort-example-in-hadoop-mapreduce.html)
 
 > [Secondary Sort Ex - 2](https://www.safaribooksonline.com/library/view/data-algorithms/9781491906170/ch01.html)
+
+>. [Good Example for Mean, Max Count etc...](http://www.slideshare.net/andreaiacono/mapreduce-34478449)
 _______________________________________________________________________________________________________________
 
 ###Sample code for CombineFileInputFormat -
