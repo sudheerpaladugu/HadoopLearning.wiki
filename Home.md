@@ -25,6 +25,8 @@
 >. [Good Example for Mean, Max Count etc...](http://www.slideshare.net/andreaiacono/mapreduce-34478449)
 
 > [MAPREDUCE PATTERNS, ALGORITHMS, AND USE CASES](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/)
+
+> [how-mapreduce-algorithm-works](http://www.journaldev.com/8848/how-mapreduce-algorithm-works)
 _______________________________________________________________________________________________________________
 
 
@@ -115,4 +117,3 @@ Share Windows folder with Oracle Virtual box - Linux box
 >. Mount WIN_Cloudera with Windows folder
 
 >. sudo mount -t vboxsf WIN_Cloudera /home/cloudera/WIN_Cloudera
-
