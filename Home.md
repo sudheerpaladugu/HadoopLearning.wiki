@@ -117,3 +117,13 @@ Share Windows folder with Oracle Virtual box - Linux box
 >. Mount WIN_Cloudera with Windows folder
 
 >. sudo mount -t vboxsf WIN_Cloudera /home/cloudera/WIN_Cloudera
+
+
+Oracle Virtual Machine Docs
+------------------------------------------
+> ###Hide/show Menubar
+
+Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will show you the file menu. You can switch to other menus using the left/right arrow keys.
+
+(https://www.youtube.com/watch?v=WURCmarofh8&feature=youtu.be)
+
