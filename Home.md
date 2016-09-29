@@ -29,6 +29,8 @@
 > [how-mapreduce-algorithm-works](http://www.journaldev.com/8848/how-mapreduce-algorithm-works)
 
 > [MapReduce Algorithms - Understanding Data Joins Part 1](http://codingjunkie.net/mapreduce-reduce-joins/)
+
+> [MapReduce Algorithms - Understanding Data Joins Part 2](http://codingjunkie.net/mapside-joins/)
 _______________________________________________________________________________________________________________
 
 
