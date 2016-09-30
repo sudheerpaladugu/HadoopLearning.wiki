@@ -26,6 +26,8 @@
 
 > [MAPREDUCE PATTERNS, ALGORITHMS, AND USE CASES](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/)
 
+> [Hadoop Basics III: Secondary Sort in MapReduce](http://blog.ditullio.fr/2015/12/28/hadoop-basics-secondary-sort-in-mapreduce/)
+
 > [how-mapreduce-algorithm-works](http://www.journaldev.com/8848/how-mapreduce-algorithm-works)
 
 > [MapReduce Algorithms - Understanding Data Joins Part 1](http://codingjunkie.net/mapreduce-reduce-joins/)
@@ -130,4 +132,3 @@ Oracle Virtual Machine Docs
 Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will show you the file menu. You can switch to other menus using the left/right arrow keys.
 
 (https://www.youtube.com/watch?v=WURCmarofh8&feature=youtu.be)
-
