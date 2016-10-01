@@ -33,6 +33,8 @@
 > [MapReduce Algorithms - Understanding Data Joins Part 1](http://codingjunkie.net/mapreduce-reduce-joins/)
 
 > [MapReduce Algorithms - Understanding Data Joins Part 2](http://codingjunkie.net/mapside-joins/)
+
+> [How-to: Create a Simple Hadoop Cluster with VirtualBox](http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
 _______________________________________________________________________________________________________________
 
 
