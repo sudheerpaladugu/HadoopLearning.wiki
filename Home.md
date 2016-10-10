@@ -39,6 +39,14 @@
 > [How-to: Create a Simple Hadoop Cluster with VirtualBox](http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
+
+               ------------------------------------------ 
+
+> [Link to Pig](http://www.cloudera.com/content/cloudera/en/resources/library/training/introduction-to-apache-pig.html)
+
+> [Link to Hive](http://www.cloudera.com/content/cloudera/en/resources/library/training/introduction-to-apache-hive.html)
+
+> [Link to ecosystem](http://www.cloudera.com/content/cloudera/en/resources/library/training/apache-hadoop-ecosystem.html)
 _______________________________________________________________________________________________________________
 
 
