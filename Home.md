@@ -1,5 +1,7 @@
 > [OOZIE URL Not found - checking sharelib](https://community.hortonworks.com/questions/50018/javalangillegalargumentexception-oozie-url-is-not.html)
 
+> [Running an Oozie workflow without having installed the sharelib] (http://gethue.com/running-an-oozie-workflow-and-getting-split-class-org-apache-oozie-action-hadoop-oozielauncherinputformatemptysplit-not-found/)
+
 ###Cloudera Docs
 >. [Cloudera Qickstart](https://www.cloudera.com/documentation/enterprise/5-5-x/topics/quickstart.html)
 
