@@ -1,3 +1,5 @@
+> [OOZIE URL Not found - checking sharelib](https://community.hortonworks.com/questions/50018/javalangillegalargumentexception-oozie-url-is-not.html)
+
 ###Cloudera Docs
 >. [Cloudera Qickstart](https://www.cloudera.com/documentation/enterprise/5-5-x/topics/quickstart.html)
 
