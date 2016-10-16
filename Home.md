@@ -44,6 +44,8 @@
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
 
+> [Extracting twitter data using flume](https://www.youtube.com/watch?v=E1w5SkE7Cco)
+
                ------------------------------------------ 
 
 > [Link to Pig](http://www.cloudera.com/content/cloudera/en/resources/library/training/introduction-to-apache-pig.html)
