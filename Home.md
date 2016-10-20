@@ -48,11 +48,11 @@
 
                ------------------------------------------ 
 
-> [Link to Pig](http://www.cloudera.com/content/cloudera/en/resources/library/training/introduction-to-apache-pig.html)
+> [Link to Pig](https://pig.apache.org/docs/r0.7.0/piglatin_ref2.html)
 
-> [Link to Hive](http://www.cloudera.com/content/cloudera/en/resources/library/training/introduction-to-apache-hive.html)
+> [Link to Hive](https://hive.apache.org/)
 
-> [Link to ecosystem](http://www.cloudera.com/content/cloudera/en/resources/library/training/apache-hadoop-ecosystem.html)
+> [Link to ecosystem](http://hadooptutorial.info/)
 _______________________________________________________________________________________________________________
 
 
