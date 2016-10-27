@@ -167,4 +167,8 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 
 > [Red Hat / CentOS: Check / List Running Services](http://www.cyberciti.biz/faq/check-running-services-in-rhel-redhat-fedora-centoslinux/)
 
+##Sqoop##
 
+> sqoop import --connect jdbc:mysql://localhost/retail_db --table departments -m1 --username root --password cloudera --hbase-table 'hb_departments' --column-family 'Departments'
+
+> sudo sqoop import --connect jdbc:mysql://localhost/retail_db --table orders --hbase-table hb_orders --hbase-row-key order_id --column-family hb_orders --hbase-create-table --username root --password cloudera
