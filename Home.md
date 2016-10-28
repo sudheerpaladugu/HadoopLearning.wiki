@@ -175,3 +175,5 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 > sudo sqoop import --connect jdbc:mysql://localhost/retail_db --table orders --hbase-table hb_orders --hbase-row-key order_id --column-family hb_orders --hbase-create-table --username root --password cloudera
 
 > sqoop import --connect jdbc:mysql://localhost/retail_db --username root --password cloudera -m 5 --target-dir /user/cloudera/sqldata/retail_db/orders --query 'select department_id,department_name from departments WHERE department_id > 3 AND $CONDITIONS' --split-by 'department_id'
+
+> [Difference between Pig and Hive-The Two Key Components of Hadoop Ecosystem](https://www.dezyre.com/article/difference-between-pig-and-hive-the-two-key-components-of-hadoop-ecosystem/79)
