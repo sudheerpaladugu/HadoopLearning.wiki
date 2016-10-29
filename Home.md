@@ -177,3 +177,5 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 > sqoop import --connect jdbc:mysql://localhost/retail_db --username root --password cloudera -m 5 --target-dir /user/cloudera/sqldata/retail_db/orders --query 'select department_id,department_name from departments WHERE department_id > 3 AND $CONDITIONS' --split-by 'department_id'
 
 > [Difference between Pig and Hive-The Two Key Components of Hadoop Ecosystem](https://www.dezyre.com/article/difference-between-pig-and-hive-the-two-key-components-of-hadoop-ecosystem/79)
+
+> [Step by step guide for Sqoop incremental imports | MySQL to Hive | Incremental updates in hive](http://www.yourtechchick.com/hadoop/hive/step-step-guide-sqoop-incremental-imports/)
