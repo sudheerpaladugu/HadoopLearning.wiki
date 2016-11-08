@@ -1,3 +1,7 @@
+###Scala
+
+> [Scala documentation](http://www.scala-lang.org/documentation/)
+
 ###Spark
 
 > [Spark Installation](http://www.cloudera.com/documentation/cdh/5-1-x/CDH5-Installation-Guide/cdh5ig_spark_configure.html)
