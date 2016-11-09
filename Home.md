@@ -2,6 +2,11 @@
 
 > [Scala documentation](http://www.scala-lang.org/documentation/)
 
+> [Eclipse Scala Plugin](https://github.com/spark-in-action/scala-archetype-sparkinaction)
+
+> [PDF](http://freecontent.manning.com/wp-content/uploads/how-to-start-developing-spark-applications-in-eclipse.pdf)
+
+
 ###Spark
 
 > [Spark Installation](http://www.cloudera.com/documentation/cdh/5-1-x/CDH5-Installation-Guide/cdh5ig_spark_configure.html)
