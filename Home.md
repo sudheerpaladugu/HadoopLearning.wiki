@@ -6,6 +6,7 @@
 
 > [Programming in Scala Book](https://doc.argcv.com/scala/Programming.in.Scala.2ed.pdf) | [How to start developing with Scala App using Eclipse](http://freecontent.manning.com/wp-content/uploads/how-to-start-developing-spark-applications-in-eclipse.pdf)
 
+> [Programming Scala](http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
 
 ###Spark
 
