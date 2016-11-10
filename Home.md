@@ -1,5 +1,11 @@
 ###Scala
 
+> [Cloudera Spark Example code](http://blog.cloudera.com/blog/2014/04/how-to-run-a-simple-apache-spark-app-in-cdh-5/)
+
+>  [page 2](https://www.cloudera.com/documentation/enterprise/5-5-x/topics/spark_develop_run.html#wordcount__section_iz2_vbb_h5)
+
+>  [page 3](https://blog.cloudera.com/blog/2015/08/how-apache-spark-scala-and-functional-programming-made-hard-problems-easy-at-barclays/)
+
 > [Scala documentation](http://www.scala-lang.org/documentation/)
 
 > [Eclipse Scala Plugin](https://github.com/spark-in-action/scala-archetype-sparkinaction)
