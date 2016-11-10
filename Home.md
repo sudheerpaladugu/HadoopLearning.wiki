@@ -4,7 +4,7 @@
 
 > [Eclipse Scala Plugin](https://github.com/spark-in-action/scala-archetype-sparkinaction)
 
-> [PDF](http://freecontent.manning.com/wp-content/uploads/how-to-start-developing-spark-applications-in-eclipse.pdf)
+> [Programming in Scala Book](https://doc.argcv.com/scala/Programming.in.Scala.2ed.pdf) | [PDF](http://freecontent.manning.com/wp-content/uploads/how-to-start-developing-spark-applications-in-eclipse.pdf)
 
 
 ###Spark
