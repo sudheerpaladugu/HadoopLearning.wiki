@@ -1,5 +1,7 @@
 ###Scala
 
+> [Transformations example](https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html)
+
 > [Cloudera Spark Example code](http://blog.cloudera.com/blog/2014/04/how-to-run-a-simple-apache-spark-app-in-cdh-5/)
 
 >  [page 2](https://www.cloudera.com/documentation/enterprise/5-5-x/topics/spark_develop_run.html#wordcount__section_iz2_vbb_h5)
