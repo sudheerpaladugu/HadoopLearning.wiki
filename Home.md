@@ -1,6 +1,6 @@
 ###Scala
 
-> [SBT Docs](http://www.scala-sbt.org/0.13/docs/Hello.htmlhttp://www.scala-sbt.org/0.13/docs/Hello.html)
+> [SBT Docs](http://www.scala-sbt.org/0.13/docs/Hello.html)
 
 > [Transformations example](https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html)
 
