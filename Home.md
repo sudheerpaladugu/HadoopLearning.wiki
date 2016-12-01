@@ -19,6 +19,8 @@
 > [Programming Scala](http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
 
 ###Spark
+> [ Configure Hive Metastore ](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/cdh_ig_hive_metastore_configure.html)
+
 > [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
 
 > [SPARK API](http://spark.apache.org/docs/latest/api.html)
