@@ -1,5 +1,11 @@
 ###Scala
 
+> [IntelliJ ScalaTest](http://www.scalatest.org/user_guide/using_scalatest_with_intellij)
+
+> [IntelliJ Plugin](http://www.scalatest.org/user_guide/using_scalatest_with_eclipse)
+
+> [Scala Test](http://www.scalatest.org/user_guide)
+
 > [SBT Docs](http://www.scala-sbt.org/0.13/docs/Hello.html)
 
 > [Transformations example](https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html)
