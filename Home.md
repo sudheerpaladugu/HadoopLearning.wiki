@@ -1,5 +1,7 @@
 ###Scala
 
+> [Scala Language Specification](http://www.scala-lang.org/files/archive/spec/2.11/)
+
 > [IntelliJ ScalaTest](http://www.scalatest.org/user_guide/using_scalatest_with_intellij)
 
 > [IntelliJ Plugin](http://www.scalatest.org/user_guide/using_scalatest_with_eclipse)
