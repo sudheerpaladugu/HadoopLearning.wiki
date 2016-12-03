@@ -1,5 +1,9 @@
 ###Scala
 
+> [Programming Scala PDF](http://ccfit.nsu.ru/~den/Scala/programming_in_scala_2nd.pdf) | (http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
+
+> [Scala 2.11 Github Link](https://github.com/deanwampler/prog-scala-2nd-ed-code-examples)
+
 > [Scala Language Specification](http://www.scala-lang.org/files/archive/spec/2.11/)
 
 > [IntelliJ ScalaTest](http://www.scalatest.org/user_guide/using_scalatest_with_intellij)
