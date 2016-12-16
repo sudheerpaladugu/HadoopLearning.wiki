@@ -1,5 +1,5 @@
 ###Scala
-> [Updating JDK in Cloudera VM](https://community.cloudera.com/t5/Hadoop-101-Training-Quickstart/In-Cloudera-Quickstart-VM-how-to-upgrade-latest-version-of-JDK/td-p/44652)
+> [Cloudera QSt VM upgrade latest version of JDK](https://community.cloudera.com/t5/Hadoop-101-Training-Quickstart/In-Cloudera-Quickstart-VM-how-to-upgrade-latest-version-of-JDK/td-p/44652)
 
 > [Programming Scala PDF](http://ccfit.nsu.ru/~den/Scala/programming_in_scala_2nd.pdf) | (http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
 
