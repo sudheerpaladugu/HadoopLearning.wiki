@@ -219,3 +219,9 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 > [Difference between Pig and Hive-The Two Key Components of Hadoop Ecosystem](https://www.dezyre.com/article/difference-between-pig-and-hive-the-two-key-components-of-hadoop-ecosystem/79)
 
 > [Step by step guide for Sqoop incremental imports | MySQL to Hive | Incremental updates in hive](http://www.yourtechchick.com/hadoop/hive/step-step-guide-sqoop-incremental-imports/)
+
+=====================================================
+##Cloudera Quickstart VM commandline
+
+>. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
+
