@@ -83,6 +83,7 @@
 > [How-to: Create a Simple Hadoop Cluster with VirtualBox](http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
+
 > [How-to: Install a Virtual Apache Hadoop Cluster with Vagrant and Cloudera Manager](https://blog.cloudera.com/blog/2014/06/how-to-install-a-virtual-apache-hadoop-cluster-with-vagrant-and-cloudera-manager/)
 
 > [Extracting twitter data using flume](https://www.youtube.com/watch?v=E1w5SkE7Cco)
