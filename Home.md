@@ -80,7 +80,7 @@
 
 > [Cloudera Quickstart VM CDH 5.4 installation (Step by Step)](https://www.youtube.com/watch?v=pmTyBL55I4E)
 
-> [How-to: Create a Simple Hadoop Cluster with VirtualBox](http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
+> ###[How-to: Create a Simple Hadoop Cluster with VirtualBox]###(http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
 
