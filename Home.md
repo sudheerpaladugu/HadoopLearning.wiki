@@ -83,6 +83,7 @@
 > [How-to: Create a Simple Hadoop Cluster with VirtualBox](http://blog.cloudera.com/blog/2014/01/how-to-create-a-simple-hadoop-cluster-with-virtualbox/)
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
+> [How-to: Install a Virtual Apache Hadoop Cluster with Vagrant and Cloudera Manager](https://blog.cloudera.com/blog/2014/06/how-to-install-a-virtual-apache-hadoop-cluster-with-vagrant-and-cloudera-manager/)
 
 > [Extracting twitter data using flume](https://www.youtube.com/watch?v=E1w5SkE7Cco)
 
@@ -121,7 +122,9 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 
 __________________________________________________________________________________________________________________________
 ###Virtual Box and Cloudera Quickstart VM Installation Tutorial
+
 >. [Virtual Box and Cloudera Quickstart VM Installation Tutorial](https://www.youtube.com/watch?v=BeCtjd86YXo)  
+
 >. [How to install Cloudera QuickStart VM on VMware](https://www.youtube.com/watch?v=oNQ8f2My5Hs) 
 
 
@@ -225,3 +228,7 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 
 >. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
 
+
+
+## Commands ##
+>. To load an external file from spark-shell simply do - ( :load PATH_TO_FILE )
