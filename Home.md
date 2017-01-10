@@ -6,6 +6,8 @@
 
 > [Scala 2.11 Github Link](https://github.com/deanwampler/prog-scala-2nd-ed-code-examples)
 
+> [Installing Scala SBT](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
+
 > [Scala Language Specification](http://www.scala-lang.org/files/archive/spec/2.11/)
 
 > [IntelliJ ScalaTest](http://www.scalatest.org/user_guide/using_scalatest_with_intellij)
