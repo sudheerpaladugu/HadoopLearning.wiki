@@ -1,4 +1,5 @@
 ###Scala
+
 > [Cloudera QSt VM upgrade latest version of JDK](https://community.cloudera.com/t5/Hadoop-101-Training-Quickstart/In-Cloudera-Quickstart-VM-how-to-upgrade-latest-version-of-JDK/td-p/44652)
 
 > [Programming Scala PDF](http://ccfit.nsu.ru/~den/Scala/programming_in_scala_2nd.pdf) | (http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
@@ -33,9 +34,14 @@
 
 ###Spark
 
-> We will need to start a socket with a port '9999' to test Scala streaming app
+> ####Streaming
+
+  . We will need to start a socket with a port '9999' to test Scala streaming app
+
   . Open terminal/command line and then type 'nc -lk 9999', as the server (socket text stream)
+
   . Then start Scala streaming app, as a receiver (stream=ssc.socketTextStream("localhost", 9999))
+
 
 > [ Configure Hive Metastore ](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/cdh_ig_hive_metastore_configure.html)
 
