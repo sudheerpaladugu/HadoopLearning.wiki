@@ -32,6 +32,11 @@
 > [Programming Scala](http://pdf.th7.cn/down/files/1508/Programming%20Scala,%202nd%20Edition.pdf)
 
 ###Spark
+
+> We will need to start a socket with a port '9999' to test Scala streaming app
+  . Open terminal/command line and then type 'nc -lk 9999', as the server (socket text stream)
+  . Then start Scala streaming app, as a receiver (stream=ssc.socketTextStream("localhost", 9999))
+
 > [ Configure Hive Metastore ](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/cdh_ig_hive_metastore_configure.html)
 
 > [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
