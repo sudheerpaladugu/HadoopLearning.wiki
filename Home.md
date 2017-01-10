@@ -40,7 +40,9 @@
 
   . Open terminal/command line and then type 'nc -lk 9999', as the server (socket text stream)
 
-  . Then start Scala streaming app, as a receiver (stream=ssc.socketTextStream("local[2]", 9999))
+  . Then start Scala streaming app, as a receiver (stream=ssc.socketTextStream("localhost", 9999))
+ 
+  . Spark Context should be created with two local threads (new SparkContext("local[2]","App")) in this case
   
   . "local[2]" - 1 JVM will be dedicated for receiver and another will be available for processing
 
