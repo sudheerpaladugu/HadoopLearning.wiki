@@ -38,7 +38,7 @@
 
   . We will need to start a socket with a port '9999' to test Scala streaming app
 
-  . Open terminal/command line and then type 'nc -lk 9999', as the server (socket text stream)
+  . Open terminal/command line and then type 'nc -lk 9999' in linux, as the server (socket text stream)
 
   . Then start Scala streaming app, as a receiver (stream=ssc.socketTextStream("localhost", 9999))
  
