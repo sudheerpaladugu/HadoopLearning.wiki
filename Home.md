@@ -6,8 +6,6 @@
 
 > [Scala 2.11 Github Link](https://github.com/deanwampler/prog-scala-2nd-ed-code-examples)
 
-> [Installing Scala SBT](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
-
 > [Scala Language Specification](http://www.scala-lang.org/files/archive/spec/2.11/)
 
 > [IntelliJ ScalaTest](http://www.scalatest.org/user_guide/using_scalatest_with_intellij)
@@ -50,6 +48,10 @@
 
 
 > [ Configure Hive Metastore ](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/cdh_ig_hive_metastore_configure.html)
+
+> [Spark Development using SBT in IntelliJ](https://leveragebigdata.wordpress.com/2016/12/09/spark-development-using-sbt-in-intellij/)
+
+> [Installing Scala SBT](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
 
 > [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
 
