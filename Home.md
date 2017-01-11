@@ -34,6 +34,14 @@
 
 ###Spark
 
+> [Spark 2.0 - Introduction to Spark 2.0 - Part 1 : Spark Session API](http://blog.madhukaraphatak.com/introduction-to-spark-two-part-1/)
+
+> [How to use SparkSession in Apache Spark 2.0](https://databricks.com/blog/2016/08/15/how-to-use-sparksession-in-apache-spark-2-0.html)
+
+> [SparkSession — The Entry Point to Spark SQL](https://jaceklaskowski.gitbooks.io/mastering-apache-spark/content/spark-sql-sparksession.html)
+
+> [Apache Spark 2.0 API Improvements: RDD, DataFrame, Dataset and SQL](http://www.agildata.com/apache-spark-2-0-api-improvements-rdd-dataframe-dataset-sql/)
+
 > ####Streaming (Executor -> Receiver)
 
   . We will need to start a socket with a port '9999' to test Scala streaming app
