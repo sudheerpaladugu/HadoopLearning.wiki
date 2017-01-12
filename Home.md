@@ -6,6 +6,8 @@
 
 > [Scala with Maven](http://docs.scala-lang.org/tutorials/scala-with-maven.html)
 
+> [Using Scala IDE on Maven projects](http://scala-ide.org/docs/tutorials/m2eclipse/)
+
 ####Scala Eclipse Editor samples End
 
 > [Cloudera QSt VM upgrade latest version of JDK](https://community.cloudera.com/t5/Hadoop-101-Training-Quickstart/In-Cloudera-Quickstart-VM-how-to-upgrade-latest-version-of-JDK/td-p/44652)
