@@ -1,4 +1,6 @@
-###Scala >>> check the links (Left side Menu under - Pages) for other Hadoop URLs
+####>>> check the links under - Pages for other Hadoop URLs
+
+###Scala 
 
 ####Scala Eclipse Editor samples
 
