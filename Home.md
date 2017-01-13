@@ -52,6 +52,10 @@
 
 ###Spark
 
+> [Spark Guide](http://www.cloudera.com/documentation/enterprise/latest/topics/spark.html)
+
+> #####[Sample Code Repositories](http://www.cloudera.com/developers/sample-code.html)
+
 > [Spark 2.0 - Introduction to Spark 2.0 - Part 1 : Spark Session API](http://blog.madhukaraphatak.com/introduction-to-spark-two-part-1/)
 
 > [How to use SparkSession in Apache Spark 2.0](https://databricks.com/blog/2016/08/15/how-to-use-sparksession-in-apache-spark-2-0.html)
