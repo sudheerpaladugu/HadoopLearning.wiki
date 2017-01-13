@@ -89,6 +89,8 @@
 
 > [Installing Scala SBT](http://www.scala-sbt.org/0.13/docs/Installing-sbt-on-Linux.html)
 
+> [ SPARK SBT Example](https://github.com/dportabella/spark-examples)
+
 > [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
 
 > [SPARK API](http://spark.apache.org/docs/latest/api.html)
