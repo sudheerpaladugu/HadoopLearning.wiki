@@ -24,3 +24,4 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 
 ./bin/spark-submit --master yarn --class <clsName> <jar> 
 
+
