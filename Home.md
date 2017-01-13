@@ -1,3 +1,8 @@
+###Certification (just for information)
+
+> [Problem 1 & 2 : CCA175 Cloudera Certification Exam for Hadoop and Spark] 1. (https://www.youtube.com/watch?v=RzNNrDbYIt8) || 2. (https://www.youtube.com/watch?v=djqRge2kPt4)
+
+> [Hadoop Certifications - Cloudera Certified Associate Spark and Hadoop Developer](https://www.youtube.com/playlist?list=PLf0swTFhTI8rJvGpOp-LujOcpk-Rlz-yE)
 ###Scala
 
 ####Scala Eclipse Editor samples
