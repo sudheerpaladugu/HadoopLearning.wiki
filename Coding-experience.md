@@ -15,9 +15,11 @@ Submit a job to cluster
 
 ./bin/spark-submit --master spark://quickstart.cloudera:6066 --deploy-mode cluster --class <clsName> <jar> 
 
+
 Submit a job as standalone
 
 ./bin/spark-submit --master spark://quickstart.cloudera:7077 --class <clsName> <jar> 
+
 
 WARN scheduler.TaskSchedulerImpl: Initial job has not accepted any resources; 
 check your cluster UI to ensure that workers are registered and have sufficient resources. Resolution below-
