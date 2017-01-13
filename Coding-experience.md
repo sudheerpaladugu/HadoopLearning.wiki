@@ -1,4 +1,4 @@
-####To submit a spark job in QS VM
+####To submit a SPARK job in QS VM
 
 go to '/usr/lib/spark'
 
