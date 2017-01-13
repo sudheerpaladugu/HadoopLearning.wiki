@@ -13,17 +13,17 @@ update SPARK_LOCAL_IP=<host ip> in "/usr/lib/spark/conf/spark-env.sh"
 
 Submit a job to cluster
 
-./bin/spark-submit --master spark://quickstart.cloudera:6066 --deploy-mode cluster --class <clsName> <jar> 
+./bin/spark-submit --master spark://quickstart.cloudera:6066 --deploy-mode cluster --class [clsName] [jarPath] 
 
 
 Submit a job as standalone
 
-./bin/spark-submit --master spark://quickstart.cloudera:7077 --class <clsName> <jar> 
+./bin/spark-submit --master spark://quickstart.cloudera:7077 --class [clsName] [jarPath] 
 
 
 WARN scheduler.TaskSchedulerImpl: Initial job has not accepted any resources; 
 check your cluster UI to ensure that workers are registered and have sufficient resources. Resolution below-
 
-./bin/spark-submit --master yarn --class <clsName> <jar> 
+./bin/spark-submit --master yarn --class [clsName] [jarPath] 
 
 
