@@ -6,6 +6,8 @@
 
 > [Hadoop Certifications - Cloudera Certified Associate Spark and Hadoop Developer](https://www.youtube.com/playlist?list=PLf0swTFhTI8rJvGpOp-LujOcpk-Rlz-yE)
 
+> [Build a Hadoop application](https://github.com/sudheerpaladugu/HadoopLearning/wiki/Home/_edit)
+
 ###Scala
 
 ####Scala Eclipse Editor samples
