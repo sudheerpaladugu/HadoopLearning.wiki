@@ -1,3 +1,5 @@
+####To submit a spark job in QS VM
+
 go to '/usr/lib/spark'
 
 run ./sbin/start-slave.sh first spark://cloudera.quickstart:7077
