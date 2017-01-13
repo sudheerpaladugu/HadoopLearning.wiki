@@ -1,4 +1,4 @@
-####>>> ---- >> check the links under - Pages for other Hadoop URLs  -->>> here-->>--->--->--->>
+####>>> ---- >> For Hadoop URLs check links under Pages   -->> here-->>--here-->--->--->>
 
 ###Scala 
 
