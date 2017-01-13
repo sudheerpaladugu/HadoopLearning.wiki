@@ -11,11 +11,11 @@ WARN util.Utils: Set SPARK_LOCAL_IP if you need to bind to another address
 update SPARK_LOCAL_IP=<host ip> in "/usr/lib/spark/conf/spark-env.sh"
 
 
-Submit job to a cluster
+Submit a job to cluster
 
 ./bin/spark-submit --master spark://quickstart.cloudera:6066 --deploy-mode cluster --class <clsName> <jar> 
 
-Submit job to standalone
+Submit a job as standalone
 
 ./bin/spark-submit --master spark://quickstart.cloudera:7077 --class <clsName> <jar> 
 
