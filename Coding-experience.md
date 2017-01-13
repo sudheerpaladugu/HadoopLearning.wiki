@@ -3,17 +3,26 @@
 go to '/usr/lib/spark'
 
 run ./sbin/start-slave.sh first spark://cloudera.quickstart:7077
+
 run ./sbin/start-master.sh 
 
 WARN util.Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+
 update SPARK_LOCAL_IP=<host ip> in "/usr/lib/spark/conf/spark-env.sh"
 
+
 Submit job to a cluster
+
 ./bin/spark-submit --master spark://quickstart.cloudera:6066 --deploy-mode cluster --class <clsName> <jar> 
 
 Submit job to standalone
+
 ./bin/spark-submit --master spark://quickstart.cloudera:7077 --class <clsName> <jar> 
-WARN scheduler.TaskSchedulerImpl: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+
+WARN scheduler.TaskSchedulerImpl: Initial job has not accepted any resources; 
+check your cluster UI to ensure that workers are registered and have sufficient resources
+
 
 ./bin/spark-submit --master yarn --class <clsName> <jar> 
+
 Result: good
