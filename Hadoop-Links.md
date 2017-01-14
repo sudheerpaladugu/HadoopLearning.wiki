@@ -152,16 +152,6 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 (https://www.youtube.com/watch?v=WURCmarofh8&feature=youtu.be)
 
 ===============================================================
-#Administration Docs
-> [Chapter 1. Setting Up Hadoop Cluster – from Hardware to Distribution](https://www.packtpub.com/mapt/book/Big-Data-and-Business-Intelligence/9781783281718/1)
-
-> [Hadoop Cluster Setup: How to Get Started](https://blog.udemy.com/hadoop-cluster-setup/)
-
-> [Hadoop Interview Questions -Setting Up Hadoop Cluster](http://www.edureka.co/blog/interview-questions/hadoop-interview-questions-hadoop-cluster/)
-
-> [General Interview Questions](http://www.edureka.co/blog/interview-questions/)
-
-==================================================================
 
 > [Red Hat / CentOS: Check / List Running Services](http://www.cyberciti.biz/faq/check-running-services-in-rhel-redhat-fedora-centoslinux/)
 
