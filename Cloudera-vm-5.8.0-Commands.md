@@ -1,3 +1,4 @@
+> [Ports Used by Components of CDH 5] (https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_ports_cdh5.html)
 
 > [Cloudera QuickStart VM] (https://www.cloudera.com/documentation/enterprise/5-8-x/topics/cloudera_quickstart_vm.html)
 
