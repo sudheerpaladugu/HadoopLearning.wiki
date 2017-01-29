@@ -9,8 +9,6 @@
 
 > SysOut/SysErr log location - /var/log/hadoop-yarn/apps/cloudera/logs/<application_id>
 
-> [WordCount Example PDF](https://web.stanford.edu/class/cs246/homeworks/tutorial.pdf)
-
 > [Hadoop Online Tutorial](http://hadooptutorial.info/introduction-to-hadoop-streaming/)
 
 > [TotalOrderPartitioner](http://blog.ditullio.fr/2016/01/04/hadoop-basics-total-order-sorting-mapreduce/) | [StackOverflow](http://stackoverflow.com/questions/25051671/totalorderpartitioner-ignores-partition-file-location)
