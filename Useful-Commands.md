@@ -2,8 +2,7 @@
 
 ***
 
-****HIVE - complex data types****
----------------------------------
+**HIVE - complex data types**
 CREATE TABLE complex(
 c1 ARRAY<INT>,
 c2 MAP<STRING, INT>,
@@ -12,7 +11,7 @@ c4 UNIONTYPE<STRING,INT>
 );
 
 INSERT INTO complex VALUES (array(1, 2), map("a", 1, "b", 2), named_struct('a','a','b','1','c',1.0), create_union(1, "a", 63));
-FAILED: SemanticException [Error 10293]: Unable to create temp file for insert values Expression of type TOK_FUNCTION not supported in insert/values
+_**FAILED: SemanticException [Error 10293]: Unable to create temp file for insert values Expression of type TOK_FUNCTION not supported in insert/values**_
 
 create a dummy table with a row to insert data in complex table like below (add CAST)
 CREATE TABLE dummy(row);
