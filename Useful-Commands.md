@@ -2,7 +2,7 @@
 
 ***
 
-**HIVE - complex data types**
+****HIVE - complex data types****
 ---------------------------------
 CREATE TABLE complex(
 c1 ARRAY<INT>,
