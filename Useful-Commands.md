@@ -1,8 +1,8 @@
-``**To change ownership of a file in HDFS:** sudo -u hdfs hadoop dfs -chown cloudera:supergroup /user/hive/warehouse/*
+*** To change ownership of a file in HDFS: sudo -u hdfs hadoop dfs -chown cloudera:supergroup /user/hive/warehouse/*
 
 ***
 
-**HIVE - complex data types**
+* HIVE - complex data types
 
 CREATE TABLE complex(
 c1 ARRAY&lt;INT>,
