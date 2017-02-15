@@ -1,5 +1,10 @@
 * To change ownership of a file in HDFS: sudo -u hdfs hadoop dfs -chown cloudera:supergroup /user/hive/warehouse/
 
+* To leave SAFE MODE Use below command
+  
+  sudo -u hdfs hdfs dfsadmin -safemode leave
+
+
 ***
 
 * HIVE - Insert data into a complex data-types table
