@@ -154,7 +154,7 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 > [Red Hat / CentOS: Check / List Running Services](http://www.cyberciti.biz/faq/check-running-services-in-rhel-redhat-fedora-centoslinux/)
 
 ##Sqoop##
-> Note:- Make sure 'Safe mode is OFF'- "hadoop dfsadmin -safemode leave or sudo -u hdfs hdfs dfsadmin -safemode leave" to execute below commands otherwise process will throw "Socket Timedout Exception and Server is not running yet"
+> Note:- Make sure 'Safe mode is OFF'- "**hadoop dfsadmin -safemode leave** or **sudo -u hdfs hdfs dfsadmin -safemode leave**" to execute below commands otherwise process will throw "Socket Timedout Exception and Server is not running yet"
 
 > sqoop import --connect jdbc:mysql://localhost/retail_db --table departments -m1 --username root --password cloudera --hbase-table 'hb_departments' --column-family 'Departments'
 
