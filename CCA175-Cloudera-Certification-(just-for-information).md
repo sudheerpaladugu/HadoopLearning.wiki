@@ -1,4 +1,4 @@
-> [Spark 1.2.1 Documentation] (https://spark.apache.org/docs/1.2.1/)
+> [Spark 1.6.0 Documentation] (https://spark.apache.org/docs/1.6.0/sql-programming-guide.html)
 
 > [Scala 2.11 Documentation] (https://www.scala-lang.org/documentation/)
 
