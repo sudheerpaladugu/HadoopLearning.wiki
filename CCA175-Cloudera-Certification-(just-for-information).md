@@ -1,6 +1,12 @@
 > [Spark 1.2.1 Documentation] (https://spark.apache.org/docs/1.2.1/)
 
-> [PySpark 1.2.1 documentation](https://spark.apache.org/docs/1.2.1/api/python/pyspark.html)
+> [Scala 2.11 Documentation] (https://www.scala-lang.org/documentation/)
+
+> [PySpark 1.6.0 documentation](https://spark.apache.org/docs/1.6.0/api/python/index.html)
+
+> **Apache Hadoop 2.6.0-cdh5.10.0**
+
+> [ Cloudera Enterprise 5.10.x Documentation](https://www.cloudera.com/documentation/enterprise/latest.html)
 
 > [Cloudera quickstart VM 5.8.0 technical stack](https://www.cloudera.com/documentation/enterprise/5-8-x/topics/cloudera_quickstart_vm.html)
 
