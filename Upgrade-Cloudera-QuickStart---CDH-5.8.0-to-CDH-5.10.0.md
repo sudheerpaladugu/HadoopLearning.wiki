@@ -1,6 +1,6 @@
 > Updating Cloudera 
 
-   sudo yum --disablerepo "\*\" --enablerepo "cloudera*" update
+   sudo yum --disablerepo "\*" --enablerepo "cloudera\*" update
 
 > Updating Python
 
