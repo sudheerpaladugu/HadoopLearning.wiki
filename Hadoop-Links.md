@@ -179,7 +179,9 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 
 >. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
 
-
+##Virtual box optimization for speed
+Run this command from window command prompt
+ `"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on`
 
 ## Commands ##
 >. To load an external file from spark-shell simply do - ( :load PATH_TO_FILE )
