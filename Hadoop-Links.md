@@ -181,7 +181,9 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 
 ##Virtual box optimization for speed
 Run this command from window command prompt
- `"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on`
+> "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on
+***
+
 
 ## Commands ##
 >. To load an external file from spark-shell simply do - ( :load PATH_TO_FILE )
