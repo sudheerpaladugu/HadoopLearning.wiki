@@ -32,4 +32,4 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 
 ### How does Spark aggregate function - aggregateByKey work?
 
-> http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work
+> <a href="http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work" target="_blank">AggregateByKey Explanation</a>
