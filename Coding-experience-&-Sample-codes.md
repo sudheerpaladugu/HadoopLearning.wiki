@@ -33,3 +33,9 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 ### How does Spark aggregate function - aggregateByKey work?
 
 <a href="http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work" target="_blank">AggregateByKey Explanation</a>
+
+
+
+# Sample Codes
+
+[spark-with-python-course](https://github.com/tmcgrath/spark-with-python-course)
