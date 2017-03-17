@@ -34,7 +34,7 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 
 <a href="http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work" target="_blank">AggregateByKey Explanation</a>
 
-<a href="https://www.edureka.co/blog/apache-spark-combinebykey-explained" target="_blank">CombineByKey Explanation</a>
+<a href="https://www.edureka.co/blog/apache-spark-combinebykey-explained" target="_blank">CombineByKey Explanation - 1</a> | <a href="https://www.edureka.co/blog/apache-spark-combinebykey-explained" target="_blank">https://github.com/mahmoudparsian/pyspark-tutorial/blob/master/tutorial/combine-by-key/spark-combineByKey.md> CombineByKey Explanation - 2 </a>
 
 
 # Sample Codes
