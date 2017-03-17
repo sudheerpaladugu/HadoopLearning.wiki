@@ -1,8 +1,8 @@
-####Github Code
+#### Github Code
 
 > [Snippets and small examples demonstrating kafka features and configs] (https://github.com/gwenshap/kafka-examples)
 
-####To submit a SPARK job in QS VM
+#### To submit a SPARK job in QS VM
 
 go to '/usr/lib/spark'
 
