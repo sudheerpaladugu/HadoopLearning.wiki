@@ -187,8 +187,10 @@ Run this command from window command prompt
 First, shutdown your VM, then in Terminal or on the command line:
 > Clone the .vmdk image to a .vdi.
 `vboxmanage clonehd "virtualdisk.vmdk" "new-virtualdisk.vdi" --format vdi`
+
 > Resize the new .vdi image (30720 == 30 GB).
 `vboxmanage modifyhd "new-virtualdisk.vdi" --resize 30720`
+
 > Optional; switch back to a .vmdk.
 `VBoxManage clonehd "cloned.vdi" "resized.vmdk" --format vmdk`
 ## Commands ##
