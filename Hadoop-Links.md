@@ -179,11 +179,17 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 
 >. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
 
-##Virtual box optimization for speed
+### Virtual box optimization for speed
 Run this command from window command prompt
 > "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on
 ***
-
-
+## Resizing a VirtualBox Disk Image (.vmdk) Convert and resize the disk image
+First, shutdown your VM, then in Terminal or on the command line:
+> Clone the .vmdk image to a .vdi.
+`vboxmanage clonehd "virtualdisk.vmdk" "new-virtualdisk.vdi" --format vdi`
+> Resize the new .vdi image (30720 == 30 GB).
+`vboxmanage modifyhd "new-virtualdisk.vdi" --resize 30720`
+> Optional; switch back to a .vmdk.
+`VBoxManage clonehd "cloned.vdi" "resized.vmdk" --format vmdk`
 ## Commands ##
 >. To load an external file from spark-shell simply do - ( :load PATH_TO_FILE )
