@@ -30,7 +30,7 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 
 ./bin/spark-submit --master yarn --class [clsName] [jarPath] 
 
-###Spark & PySpark Shell commands
+### Spark & PySpark Shell commands
 
 >  pyspark --master local --driver-memory 1G --executor-memory 1G --executor-cores 3 --num-executors 3
 
