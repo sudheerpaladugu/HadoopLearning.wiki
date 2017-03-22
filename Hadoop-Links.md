@@ -193,5 +193,18 @@ First, shutdown your VM, then in Terminal or on the command line:
 
 > Optional; switch back to a .vmdk.
 `VBoxManage clonehd "cloned.vdi" "resized.vmdk" --format vmdk`
+
+##Stopping Unnecessary services in Cloudera Quickstart VM
+> sudo service impala-server stop
+> sudo service impala-catalog stop
+> sudo service impala-state-store stop
+> sudo service oozie stop
+> sudo service hbase-solr-indexer stop
+> sudo service solr-server stop
+> sudo service hbase-thrift stop
+> sudo service hbase-rest stop
+> sudo service hbase-regionserver stop
+> sudo service hbase-master stop
+
 ## Commands ##
 >. To load an external file from spark-shell simply do - ( :load PATH_TO_FILE )
