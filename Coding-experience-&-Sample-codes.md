@@ -30,6 +30,12 @@ check your cluster UI to ensure that workers are registered and have sufficient 
 
 ./bin/spark-submit --master yarn --class [clsName] [jarPath] 
 
+###Spark & PySpark Shell commands
+
+>  pyspark --master local --driver-memory 1G --executor-memory 1G --executor-cores 3 --num-executors 3
+
+> spark-shell --master local --driver-memory 2G --executor-memory 2G --executor-cores 3 --num-executors 3
+
 ### How does Spark aggregate function - aggregateByKey work?
 
 <a href="http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work" target="_blank">AggregateByKey Explanation</a>
