@@ -179,9 +179,12 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 
 >. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
 
+### Virtual Box Show VM Info
+> C:\Users\ckodavanti\VirtualBox VMs\cq-vm-5.8.0-0-cos6.8>"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" showvminfo cq-vm-5.8.0-0-cos6.8
+
 ### Virtual box optimization for speed
 Run this command from window command prompt
-> "C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on
+> C:\Users\ckodavanti\VirtualBox VMs\cq-vm-5.8.0-0-cos6.8>"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on
 ***
 ## Resizing a VirtualBox Disk Image (.vmdk) Convert and resize the disk image
 First, shutdown your VM, then in Terminal or on the command line:
