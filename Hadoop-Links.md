@@ -186,7 +186,7 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 Run this command from window command prompt
 > C:\Users\ckodavanti\VirtualBox VMs\cq-vm-5.8.0-0-cos6.8>"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" modifyvm cloudera-quickstart-vm-5.8.0-0-virtualbox_1 --largepages on
 ***
-## Resizing a VirtualBox Disk Image (.vmdk) Convert and resize the disk image
+### Resizing a VirtualBox Disk Image (.vmdk) Convert and resize the disk image
 First, shutdown your VM, then in Terminal or on the command line:
 > Clone the .vmdk image to a .vdi.
 `vboxmanage clonehd "virtualdisk.vmdk" "new-virtualdisk.vdi" --format vdi`
@@ -197,7 +197,7 @@ First, shutdown your VM, then in Terminal or on the command line:
 > Optional; switch back to a .vmdk.
 `VBoxManage clonehd "cloned.vdi" "resized.vmdk" --format vmdk`
 
-##Stopping Unnecessary services in Cloudera Quickstart VM
+### Stopping Unnecessary services in Cloudera Quickstart VM
 >  sudo service impala-server stop
 
 >  sudo service impala-catalog stop
