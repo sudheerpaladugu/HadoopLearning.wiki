@@ -36,7 +36,7 @@
 
 > [Create a Simple Hadoop Cluster with VirtualBox VIDEO](https://www.youtube.com/watch?v=-YEcJquYsFo)
 
-> ####[How-to: Install a Virtual Apache Hadoop Cluster with Vagrant and Cloudera Manager](https://blog.cloudera.com/blog/2014/06/how-to-install-a-virtual-apache-hadoop-cluster-with-vagrant-and-cloudera-manager/)
+> #### [How-to: Install a Virtual Apache Hadoop Cluster with Vagrant and Cloudera Manager](https://blog.cloudera.com/blog/2014/06/how-to-install-a-virtual-apache-hadoop-cluster-with-vagrant-and-cloudera-manager/)
 
 > [Extracting twitter data using flume](https://www.youtube.com/watch?v=E1w5SkE7Cco)
 
@@ -50,7 +50,7 @@
 _______________________________________________________________________________________________________________
 
 
-###Sample code for CombineFileInputFormat -
+### Sample code for CombineFileInputFormat -
 >. [Enabling you for cloud and big data](http://blog.enablecloud.com/2014/05/writing-custom-hadoop-writable-and.html?m=1)
 
 >. [Process Small Files on Hadoop Using CombineFileInputFormat (1)](
@@ -68,7 +68,7 @@ http://stackoverflow.com/questions/14270317/implementation-or-combinefileinputfo
 [StackOverflow](http://stackoverflow.com/questions/34679187/hadoop-mapreduce-custom-writable-static-context)
 
 
-###Youtube Tutorial
+### Youtube Tutorial
 >. [IT Versity for MS Students] (https://www.youtube.com/c/itversityin) 
 
 >. [Hadoop Map Reduce Programming 101 - 02 Setup Hadoop Cloudera Quick Start VM](https://www.youtube.com/watch?v=p7uCyFfWL-c)
@@ -82,7 +82,7 @@ ________________________________________________________________________________
 
 
 -------------------------------------
-###Import OVF file to Oracle Virtual Machine - 
+### Import OVF file to Oracle Virtual Machine - 
 
 [To recover below error in windows 10] 
 >. 1. [Go to Windows 10 BIOS] (http://www.laptopmag.com/articles/access-bios-windows-10)
@@ -123,7 +123,7 @@ Interface:
 IAppliance {8398f026-4add-4474-5bc3-2f9f2140b23e}
 
 ---------------------------------------------------------------------------------------------------------
-Share Windows folder with Oracle Virtual box - Linux box
+### Share Windows folder with Oracle Virtual box - Linux box
 >1 -Create a folder Windows - WIN_Cloudera
 
 >. Select this folder in Oracle Virtual Box - Settings - Shared Folder 
@@ -141,9 +141,9 @@ Share Windows folder with Oracle Virtual box - Linux box
 >. sudo mount -t vboxsf WIN_Cloudera /home/cloudera/WIN_Cloudera
 
 
-Oracle Virtual Machine Docs
+## Oracle Virtual Machine Docs
 ------------------------------------------
-> ###Hide/show Menubar
+> ### Hide/show Menubar
 
 Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will show you the file menu. You can switch to other menus using the left/right arrow keys.
 
@@ -153,7 +153,7 @@ Well, try to press HostKey + <HOME> and after that the Arrow Down key. This will
 
 > [Red Hat / CentOS: Check / List Running Services](http://www.cyberciti.biz/faq/check-running-services-in-rhel-redhat-fedora-centoslinux/)
 
-##Sqoop##
+### Sqoop
 > Note:- Make sure 'Safe mode is OFF'use below command -
 
 > "**hadoop dfsadmin -safemode leave** 
@@ -175,7 +175,7 @@ to execute below commands otherwise process will throw "Socket Timedout Exceptio
 > [Step by step guide for Sqoop incremental imports | MySQL to Hive | Incremental updates in hive](http://www.yourtechchick.com/hadoop/hive/step-step-guide-sqoop-incremental-imports/)
 
 =====================================================
-##Cloudera Quickstart VM commandline
+### Cloudera Quickstart VM commandline
 
 >. [Starting services](http://www.cloudera.com/documentation/enterprise/5-4-x/topics/cdh_ig_services_stop.html)
 
