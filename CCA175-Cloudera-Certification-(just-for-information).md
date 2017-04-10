@@ -21,3 +21,8 @@
 > [Hadoop Certifications - Cloudera Certified Associate Spark and Hadoop Developer](https://www.youtube.com/playlist?list=PLf0swTFhTI8rJvGpOp-LujOcpk-Rlz-yE) | [Practice Code](https://github.com/sudheerpaladugu/code/tree/master/hadoop/edw/cloudera)
 
 > [Build a Hadoop application](https://github.com/sudheerpaladugu/HadoopLearning/wiki/Home/_edit)
+
+> [Using Kafka with Flume](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html)
+
+> [Using Kafka](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_using.html)
+
