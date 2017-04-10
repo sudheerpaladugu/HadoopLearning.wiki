@@ -24,5 +24,5 @@
 
 > [Using Kafka 2.1.x with Flume 1.6.0](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html) | [Simple Example](http://archive.cloudera.com/cdh5/cdh/5/flume-ng/FlumeUserGuide.html#a-simple-example)
 
-> [Using Kafka 2.1.x](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_using.html) | [Kafka Properties in CDH 5.10.0] (https://www.cloudera.com/documentation/enterprise/properties/5-10-x/topics/cm_props_cdh5100_kafka.html)
+> [Using Kafka 2.1.x](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_using.html) | [Kafka Properties in CDH 5.10.0](https://www.cloudera.com/documentation/enterprise/properties/5-10-x/topics/cm_props_cdh5100_kafka.html)
 
