@@ -26,3 +26,6 @@
 
 > [Using Kafka 2.1.x](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_using.html) | [Kafka Properties in CDH 5.10.0](https://www.cloudera.com/documentation/enterprise/properties/5-10-x/topics/cm_props_cdh5100_kafka.html)
 
+> [Spark Streaming + Kafka Integration Guide](http://spark.apache.org/docs/1.6.0/streaming-kafka-integration.html)
+
+> [Spark Streaming + Flume Integration Guide](http://spark.apache.org/docs/1.6.0/streaming-flume-integration.html)
