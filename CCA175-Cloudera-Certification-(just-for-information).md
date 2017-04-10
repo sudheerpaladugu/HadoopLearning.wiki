@@ -22,7 +22,7 @@
 
 > [Build a Hadoop application](https://github.com/sudheerpaladugu/HadoopLearning/wiki/Home/_edit)
 
-> [Using Kafka with Flume](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html)
+> [Using Kafka with Flume](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html) | [Simple Example](http://archive.cloudera.com/cdh5/cdh/5/flume-ng/FlumeUserGuide.html#a-simple-example)
 
 > [Using Kafka](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_using.html)
 
