@@ -29,3 +29,11 @@
 > [Spark Streaming + Kafka Integration Guide](http://spark.apache.org/docs/1.6.0/streaming-kafka-integration.html)
 
 > [Spark Streaming + Flume Integration Guide](http://spark.apache.org/docs/1.6.0/streaming-flume-integration.html)
+
+> [Changes to CCA 175, itversity and labs](https://www.youtube.com/watch?v=CWzr3iONCo8)
+
+> [Big Data Workshop - live training - 2017 January](https://www.youtube.com/watch?v=z7MtjZHeNhI&list=PLf0swTFhTI8q4pvjNTcjMPzCYPZIrpPAa)
+
+> [Big Data Workshop - live training - 2017 February](https://www.youtube.com/watch?v=-EynDu-OsBY&list=PLf0swTFhTI8pF2LlundTPc5Pn1TIbUhri)
+
+
