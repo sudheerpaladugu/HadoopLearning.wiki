@@ -39,7 +39,7 @@
 
 
 ***
-##Source:Kafka --Channel:Memory, and Sink:hdfs
+##Source:Kafka Topic --Channel:Memory, and Sink:hdfs
 *  tier1.sources  = source1 
 *  tier1.channels = channel1 
 *  tier1.sinks = sink1  
@@ -67,4 +67,34 @@
 *  tier1.sinks.sink1.hdfs.fileType = DataStream 
 *  tier1.sinks.sink1.channel = channel1 
 
+***
+* flume-ng agent --name a1 --conf /home/cloudera/flume/conf --conf-file /home/cloudera/flume/conf/kafkasink.conf
+* ##Source: exec, Channel:FILE, and Sink: Kafka Topic
+* #kafkasink.conf
+* a1.sources = r1
+* a1.sinks = k1
+* a1.channels = c1
+
+* a1.sources.r1.type = exec 
+* a1.sources.r1.command = tail -F /opt/gen_logs/logs/access.log
+
+* a1.sinks.k1.type = org.apache.flume.sink.kafka.KafkaSink
+* a1.sinks.k1.kafka.topic = weblogs
+* a1.sinks.k1.kafka.bootstrap.servers = localhost:9092,localhost:9092
+* a1.sinks.k1.kafka.flumeBatchSize = 20
+* a1.sinks.k1.kafka.producer.acks = 1
+* a1.sinks.k1.kafka.producer.linger.ms = 1
+* a1.sinks.ki.kafka.producer.compression.type = snappy
+
+* a1.channels.c1.type = FILE 
+* a1.channels.c1.capacity = 20000
+* a1.channels.c1.transactionCapacity = 1000
+* a1.channels.c1.checkpointInterval = 3000
+* a1.channels.c1.maxFileSize = 2146435071
+
+* a1.sources.r1.channels = c1
+* a1.sinks.k1.channel = c1
+
+* sudo bin/kafka-console-consumer.sh --topic weblogs --zookeeper localhost:2181
+* start_weblogs
 ***
