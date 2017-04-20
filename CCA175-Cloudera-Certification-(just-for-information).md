@@ -37,30 +37,34 @@
 > [Big Data Workshop - live training - 2017 February](https://www.youtube.com/watch?v=-EynDu-OsBY&list=PLf0swTFhTI8pF2LlundTPc5Pn1TIbUhri)
 
 
-=============================== Source:Kafka --Channel:Memory, and Sink:hdfs ==============
- tier1.sources  = source1
- tier1.channels = channel1
- tier1.sinks = sink1 
 
- tier1.sources.source1.type = org.apache.flume.source.kafka.KafkaSource
- tier1.sources.source1.zookeeperConnect = localhost:2181
- tier1.sources.source1.kafka.bootstrap.servers = localhost:9092,localhost:9093 
- tier1.sources.source1.kafka.topics = weblogs
- tier1.sources.source1.kafka.consumer.group.id = flume
- tier1.sources.source1.channels = channel1
- tier1.sources.source1.interceptors = i1
- tier1.sources.source1.interceptors.i1.type = timestamp
- tier1.sources.source1.kafka.consumer.timeout.ms = 100 
- 
- tier1.channels.channel1.type = memory
- tier1.channels.channel1.capacity = 10000
- tier1.channels.channel1.transactionCapacity = 1000
- 
- tier1.sinks.sink1.type = hdfs
- tier1.sinks.sink1.hdfs.path = /user/cloudera/kafka/%{topic}/%y-%m-%d
- tier1.sinks.sink1.hdfs.rollInterval = 5
- tier1.sinks.sink1.hdfs.rollSize = 0
- tier1.sinks.sink1.hdfs.rollCount = 0
- tier1.sinks.sink1.hdfs.fileType = DataStream
- tier1.sinks.sink1.channel = channel1
-==============================================
+***
+##Source:Kafka --Channel:Memory, and Sink:hdfs
+*  tier1.sources  = source1 
+*  tier1.channels = channel1 
+*  tier1.sinks = sink1  
+*  
+*  tier1.sources.source1.type = org.apache.flume.source.kafka.KafkaSource 
+*  tier1.sources.source1.zookeeperConnect = localhost:2181 
+*  tier1.sources.source1.kafka.bootstrap.servers = localhost:9092,localhost:9093  
+*  tier1.sources.source1.kafka.topics = weblogs 
+*  tier1.sources.source1.kafka.consumer.group.id = flume 
+*  tier1.sources.source1.channels = channel1 
+*  tier1.sources.source1.interceptors = i1 
+*  tier1.sources.source1.interceptors.i1.type = timestamp 
+*  tier1.sources.source1.kafka.consumer.timeout.ms = 100  
+*   
+*  tier1.channels.channel1.type = memory 
+*  tier1.channels.channel1.capacity = 10000 
+*  tier1.channels.channel1.transactionCapacity = 1000 
+*   
+*  tier1.sinks.sink1.type = hdfs 
+*  tier1.sinks.sink1.hdfs.path = /user/cloudera/kafka/%{topic}/%y-%m-%d 
+*  tier1.sinks.sink1.hdfs.rollInterval = 5  
+*  tier1.sinks.sink1.hdfs.rollSize = 0 
+*  tier1.sinks.sink1.hdfs.rollCount = 0  
+*  
+*  tier1.sinks.sink1.hdfs.fileType = DataStream 
+*  tier1.sinks.sink1.channel = channel1 
+
+***
