@@ -4,6 +4,8 @@ ___#### >>> For Hadoop URLs check links under Pages   -->> here-->>--here-->--->
 
 ####Scala Eclipse Editor samples
 
+> [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
+
 > [Scala-module-dependency-sample](https://github.com/scala/scala-module-dependency-sample)
 
 > [Scala with Maven](http://docs.scala-lang.org/tutorials/scala-with-maven.html)
@@ -79,7 +81,7 @@ ___#### >>> For Hadoop URLs check links under Pages   -->> here-->>--here-->--->
 
 > [ SPARK SBT Example](https://github.com/dportabella/spark-examples)
 
-> [ SPARK Maven Central ](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.apache.spark%22)
+
 
 > [SPARK API](http://spark.apache.org/docs/latest/api.html)
 
