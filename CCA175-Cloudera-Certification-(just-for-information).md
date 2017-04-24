@@ -1,3 +1,4 @@
+
 > [Spark 1.6.0 Documentation] (https://spark.apache.org/docs/1.6.0/sql-programming-guide.html)
 
 > [Scala 2.11 Documentation] (https://www.scala-lang.org/documentation/)
@@ -36,7 +37,9 @@
 
 > [Big Data Workshop - live training - 2017 February](https://www.youtube.com/watch?v=-EynDu-OsBY&list=PLf0swTFhTI8pF2LlundTPc5Pn1TIbUhri)
 
+> [Exam Preparation](http://discuss.itversity.com/t/cca-175-cleared/1889)
 
+> [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/spark_sparksql.html)
 
 ***
 ##Source:Kafka Topic --Channel:Memory, and Sink:hdfs
