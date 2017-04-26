@@ -83,11 +83,11 @@
 
 * a1.sinks.k1.type = org.apache.flume.sink.kafka.KafkaSink
 * a1.sinks.k1.kafka.topic = weblogs
-* a1.sinks.k1.kafka.bootstrap.servers = localhost:9092,localhost:9092
+* a1.sinks.k1.kafka.bootstrap.servers = localhost:9092,localhost:9093
 * a1.sinks.k1.kafka.flumeBatchSize = 20
 * a1.sinks.k1.kafka.producer.acks = 1
 * a1.sinks.k1.kafka.producer.linger.ms = 1
-* a1.sinks.ki.kafka.producer.compression.type = snappy
+* a1.sinks.k1.kafka.producer.compression.type = snappy
 
 * a1.channels.c1.type = FILE 
 * a1.channels.c1.capacity = 20000
