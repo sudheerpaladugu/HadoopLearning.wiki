@@ -39,7 +39,7 @@
 
 > [Exam Preparation](http://discuss.itversity.com/t/cca-175-cleared/1889)
 
-> [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/spark_sparksql.html)
+> [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_sparksql.html)
 
 ***
 ##Source:Kafka Topic --Channel:Memory, and Sink:hdfs
