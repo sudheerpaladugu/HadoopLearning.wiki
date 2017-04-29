@@ -41,6 +41,8 @@
 
 > [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_sparksql.html)
 
+> [Using Apache Avro Data Files with CDH](https://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_avro_usage.html)
+
 ***
 ##Source:Kafka Topic --Channel:Memory, and Sink:hdfs
 *  tier1.sources  = source1 
