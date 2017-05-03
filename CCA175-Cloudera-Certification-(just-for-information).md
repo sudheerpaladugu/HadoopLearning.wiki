@@ -21,6 +21,12 @@
 
 > [Hadoop Certifications - Cloudera Certified Associate Spark and Hadoop Developer](https://www.youtube.com/playlist?list=PLf0swTFhTI8rJvGpOp-LujOcpk-Rlz-yE) | [Practice Code](https://github.com/sudheerpaladugu/code/tree/master/hadoop/edw/cloudera)
 
+### How does Spark aggregate function - aggregateByKey work?
+
+<a href="http://stackoverflow.com/questions/24804619/how-does-spark-aggregate-function-aggregatebykey-work" target="_blank">AggregateByKey Explanation</a>
+
+<a href="https://www.edureka.co/blog/apache-spark-combinebykey-explained" target="_blank">CombineByKey Explanation - 1 </a> | <a href="https://github.com/mahmoudparsian/pyspark-tutorial/blob/master/tutorial/combine-by-key/spark-combineByKey.md" target="_blank"> CombineByKey Explanation - 2 </a>
+
 > [Build a Hadoop application](https://github.com/sudheerpaladugu/HadoopLearning/wiki/Home/_edit)
 
 > [Using Kafka 2.1.x with Flume 1.6.0](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html) | [Simple Example](http://archive.cloudera.com/cdh5/cdh/5/flume-ng/FlumeUserGuide.html#a-simple-example)
