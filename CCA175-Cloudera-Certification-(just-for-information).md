@@ -4,6 +4,7 @@
   
   * [Accessing Avro Data Files From Spark SQL Applications](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/spark_avro.html#avro)   
   * [Accessing External Storage from Spark](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/spark_external_storage.html#storage)
+
 > [Scala 2.11 Documentation] (https://www.scala-lang.org/documentation/)
 
 > [PySpark 1.6.0 documentation](https://spark.apache.org/docs/1.6.0/api/python/index.html)
