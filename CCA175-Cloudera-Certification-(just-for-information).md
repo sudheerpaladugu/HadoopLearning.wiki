@@ -53,6 +53,8 @@
 
 > [Exam Preparation](http://discuss.itversity.com/t/cca-175-cleared/1889)
 
+> [Exam Preparation 2](http://www.hadoopexam.com/cloudera_certification/cca175/cca_175_hadoop_cloudera_spark_certification_questions_dumps_practice_test.html)
+
 > [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_sparksql.html)
 
 > [Using Apache Avro Data Files with CDH](https://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_avro_usage.html)
