@@ -31,6 +31,10 @@
 
 <a href="https://www.edureka.co/blog/apache-spark-combinebykey-explained" target="_blank">CombineByKey Explanation - 1 </a> | <a href="https://github.com/mahmoudparsian/pyspark-tutorial/blob/master/tutorial/combine-by-key/spark-combineByKey.md" target="_blank"> CombineByKey Explanation - 2 </a>
 
+[Spark PairRDDFunctions: CombineByKey](http://codingjunkie.net/spark-combine-by-key/) [Code](https://gist.github.com/bbejeck/d3f458b6ec26c23848cd)
+
+[How createCombiner,mergeValue, mergeCombiner works in CombineByKey in Spark ( Using Scala)](http://stackoverflow.com/questions/29246756/how-createcombiner-mergevalue-mergecombiner-works-in-combinebykey-in-spark-us)
+
 > [Build a Hadoop application](https://github.com/sudheerpaladugu/HadoopLearning/wiki/Home/_edit)
    * [Building Spark Applications](https://www.cloudera.com/documentation/enterprise/5-9-x/topics/spark_building.html)
 > [Using Kafka 2.1.x with Flume 1.6.0](https://www.cloudera.com/documentation/kafka/latest/topics/kafka_flume.html) | [Simple Example](http://archive.cloudera.com/cdh5/cdh/5/flume-ng/FlumeUserGuide.html#a-simple-example)
