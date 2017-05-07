@@ -55,6 +55,8 @@
 
 > [Exam Preparation 2](http://www.hadoopexam.com/cloudera_certification/cca175/cca_175_hadoop_cloudera_spark_certification_questions_dumps_practice_test.html)
 
+> [Exam Preparation 3](https://books.google.com/books?id=-rTMDAAAQBAJ&pg=PA2&lpg=PA2&dq=hadoopexam+cloudera+cca175&source=bl&ots=jpCDUppWdm&sig=4MzS2rTx7P8VuvaJCEg8dsL1zbY&hl=en&sa=X&ved=0ahUKEwjRu8-K6NzTAhVr7YMKHVAyDhsQ6AEIPjAH#v=onepage&q=hadoopexam%20cloudera%20cca175&f=false)
+
 > [Use metastore tables as an input source or an output sink for Spark applications - Using Spark SQL](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_sparksql.html)
 
 > [Using Apache Avro Data Files with CDH](https://www.cloudera.com/documentation/enterprise/latest/topics/cdh_ig_avro_usage.html)
