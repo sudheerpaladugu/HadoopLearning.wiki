@@ -1,5 +1,7 @@
 > [ CCAH ](https://www.youtube.com/playlist?list=PLf0swTFhTI8o5IZuk-m72ow0TBnyhqCAF)
 
+> [Cloudera Codes PDF](https://www.cloudera.com/documentation/enterprise/5-8-x/PDF/cloudera-spark.pdf)
+
 > [Spark 1.6.0 API] (https://spark.apache.org/docs/1.6.1/api.html)
 
 > [Spark 1.6.0 Documentation] (https://spark.apache.org/docs/1.6.0/sql-programming-guide.html)
