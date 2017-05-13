@@ -1,3 +1,6 @@
+
+> [Using the spark-avro Library to Access Avro Data Sources](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_avro.html)
+
 > [ CCAH ](https://www.youtube.com/playlist?list=PLf0swTFhTI8o5IZuk-m72ow0TBnyhqCAF)
 
 > [Cloudera Codes PDF](https://www.cloudera.com/documentation/enterprise/5-8-x/PDF/cloudera-spark.pdf)
