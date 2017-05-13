@@ -1,4 +1,6 @@
 
+> [Accessing External Storage from Spark](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_external_storage.html#storage)
+
 > [Using the spark-avro Library to Access Avro Data Sources](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_avro.html)
 
 > [ CCAH ](https://www.youtube.com/playlist?list=PLf0swTFhTI8o5IZuk-m72ow0TBnyhqCAF)
