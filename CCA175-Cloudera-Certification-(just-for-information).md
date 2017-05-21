@@ -1,4 +1,15 @@
+*Databricks*
 
+> [Sorting Data](https://docs.databricks.com/spark/latest/dataframes-datasets/introduction-to-dataframes-scala.html)
+
+> [Secondary Sort](http://stdatalabs.blogspot.com/2017/02/mapreduce-vs-spark-secondary-sort.html)
+
+> [How to sort a list in Scala by two fields?](http://stackoverflow.com/questions/10027543/how-to-sort-a-list-in-scala-by-two-fields)  ___ [Other](http://alvinalexander.com/scala/scala-list-class-filter-method-function-examples)
+> [How to explode columns?](http://stackoverflow.com/questions/37391241/how-to-explode-columns/37392793#37392793)
+
+> [Copy schema from one dataframe to another dataframe](http://stackoverflow.com/questions/36795680/copy-schema-from-one-dataframe-to-another-dataframe)
+
+-----------------------------------------------------------------------------------------
 > [Accessing External Storage from Spark](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_external_storage.html#storage)
 
 > [Using the spark-avro Library to Access Avro Data Sources](https://www.cloudera.com/documentation/enterprise/5-10-x/topics/spark_avro.html)
